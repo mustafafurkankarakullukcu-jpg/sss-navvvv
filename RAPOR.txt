@@ -1,0 +1,33 @@
+MKS TÜM KAYNAKLAR EKLEME RAPORU
+
+Önceki toplam soru: 2574
+Eklenen temiz ve cevap anahtarlı soru: 979
+Tekrar olduğu için atlanan: 3
+Yeni toplam soru: 3553
+Yeni toplam test: 95
+Kategori sayısı: 33
+
+Kaynak bazında eklenenler:
+- Anadolu Arkeolojisi: 37 soru (tespit: 47, cevap anahtarı: 47)
+- Anadolu Kültür Tarihi: 76 soru (tespit: 100, cevap anahtarı: 100)
+- Bizans Tarihi: 58 soru (tespit: 75, cevap anahtarı: 75)
+- Genel Turizm Bilgisi: 47 soru (tespit: 59, cevap anahtarı: 59)
+- Müzecilik ve Sergileme: 56 soru (tespit: 62, cevap anahtarı: 62)
+- Millî Mücadele Tarihi: 54 soru (tespit: 73, cevap anahtarı: 73)
+- Mitoloji ve Din: 73 soru (tespit: 82, cevap anahtarı: 82)
+- Ortaçağdan Günümüze Anadolu Uygarlıkları: 60 soru (tespit: 65, cevap anahtarı: 65)
+- Türk Askerî Teşkilat Tarihi: 86 soru (tespit: 100, cevap anahtarı: 100)
+- Türk Kültürü ve Tarihine Giriş: 77 soru (tespit: 80, cevap anahtarı: 80)
+- Temel İlk Yardım Bilgisi: 32 soru (tespit: 39, cevap anahtarı: 39)
+- Turist Davranışı: 57 soru (tespit: 63, cevap anahtarı: 63)
+- Turist Rehberliği: 53 soru (tespit: 67, cevap anahtarı: 67)
+- Turizm Mevzuatı: 52 soru (tespit: 72, cevap anahtarı: 72)
+- Turizm Sosyolojisi: 76 soru (tespit: 100, cevap anahtarı: 100)
+- Turizm Tarihi: 52 soru (tespit: 62, cevap anahtarı: 62)
+- Turizm ve İletişim: 33 soru (tespit: 44, cevap anahtarı: 44)
+
+Kalite filtresi:
+- Cevap anahtarı bulunmayan sorular eklenmedi.
+- PDF satırında kesilmiş veya bozulmuş şıklar eklenmedi.
+- Aynı soru metni tekrar eklenmedi.
+- Doğru cevap açıklaması şık harfinden bağımsız metin olarak gösterilir.
